@@ -1,0 +1,23 @@
+
+body{
+    font-family: 'Times New Roman';
+}
+header{
+    background-color: rgb(4, 8, 241);
+    color: rgb(233, 6, 6);
+    padding: 50px;
+
+}
+a{
+    color: white;
+}
+img{
+    min-width:100%;
+    max-width: 100%;
+}
+
+.large-text{
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center;   
+}
